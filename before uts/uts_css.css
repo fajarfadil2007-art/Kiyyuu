@@ -1,0 +1,136 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+/* Header */
+header {
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 20px;
+    background-image: url(https://bolulembang.co.id/wp-content/uploads/2021/03/gedung-sate.jpeg);
+    background-size: cover;
+    background-position: center  ;
+}
+
+/* Section */
+section {
+    padding: 20px;
+}
+
+/* Sejarah */
+.sejarah {
+    background-color: white;
+    margin: 20px;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+/* Top daerah */
+.top-daerah {
+    background-color: rgb(255, 255, 255);
+    margin: 20px;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+/* Card */
+.container {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.card {
+    background-color: #3498db;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    flex: 1;
+    text-align: center;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #2c3e50;
+    color: white;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #2c3e50;
+    color: white;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Popup background */
+.popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    justify-content: center;
+    align-items: center;
+}
+
+/* Popup box */
+.popup-content {
+    background: rgb(51, 51, 51);
+    padding: 20px;
+    width: 300px;
+    border-radius: 10px;
+    text-align: left;
+}
+/* untuk, sejajarkan radio bottom*/
+.radio-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+}
+
+.radio-group input {
+    width: auto;
+}
+
+/* Close button */
+.close {
+    float: right;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* Form styling */
+form input,
+form textarea {
+    width: 100%;
+    margin: 5px 0 10px;
+    padding: 5px;
+}
+
+button {
+    padding: 8px 15px;
+    cursor: pointer;
+}

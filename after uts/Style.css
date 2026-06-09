@@ -1,0 +1,24 @@
+.container-root{
+  display: flex;
+  background-color: grey;
+  justify-content: center;
+  align-items: center;
+  min-height: 250px;
+}
+
+.sub-container{
+  border-radius: 5px;
+  background-color: white;
+  padding: 8px;
+  min-width: 100px;
+}
+
+button{
+  text-decoration: none;
+  background-color: green;
+  color: white;
+  padding: 4px;
+  display: inline-block;
+  border: none;
+  border-radius: 3px;
+}

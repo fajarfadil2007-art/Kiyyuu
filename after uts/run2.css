@@ -1,0 +1,57 @@
+body{
+    background-color: #f4f4f4;
+    font-family: Consolas, monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container{
+    width: 900px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+h1{
+    padding: 20px;
+    margin: 0;
+    font-size: 50px;
+    color: #333;
+}
+
+.code-box{
+    background: #1e1e1e;
+    color: white;
+    padding: 25px;
+    font-size: 22px;
+    line-height: 1.7;
+}
+
+.comment{
+    color: #7f8c8d;
+    font-style: italic;
+}
+
+.keyword{
+    color: #c678dd;
+}
+
+.variable{
+    color: #f1c40f;
+}
+
+.number{
+    color: #e67e22;
+}
+
+.operator{
+    color: #ff6b6b;
+}
+
+.text{
+    color: #98c379;
+}

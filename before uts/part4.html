@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <h2>FORM INPUT DATA</h2>
+    <form action="" method="post">
+        Nama : <input type="text" name="Nama"><br>
+        Password : <input type="password" name="sandi"><br>
+        Email : <input type="email" name="surel"><br>
+        Umur : <input type="number" name="usia"><br>
+        Gender : <input type="radio" name="jk" value="L"> Laki Laki
+                 <input type="radio" name="jk" valur="P"> Perempuan<br>
+        Hobi : <input type="checkbox" name="hobi" value="bola"> Bola
+               <input type="checkbox" name="hobi" value="coding"> coding<br>
+        Tanggal Lahir : <input type="date" name="tgl"><br>
+        Upload file : <input type="file" name="foto"><br>
+        <button type="submit">Kirim</button> -->
+   <fieldset>
+        <legend>Data Mahasiswa</legend>
+        <form>
+            <table>
+                <tr>
+                    <td>Nama Lengkap</td>
+                    <td>:</td>
+                    <td><input type="text" name="nama"></td>
+                </tr>
+
+                <tr>
+                    <td>NIM</td>
+                    <td>:</td>
+                    <td><input type="text" name="nim"></td>
+                </tr>
+
+                <tr>
+                    <td>Email</td>
+                    <td>:</td>
+                    <td><input type="email" name="email"></td>
+                </tr>
+
+                <tr>
+                    <td>Jenis Kelamin</td>
+                    <td>:</td>
+                    <td>
+                        <input type="radio" name="jk" value="L"> Laki-laki
+                        <input type="radio" name="jk" value="P"> Perempuan
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Program Studi</td>
+                    <td>:</td>
+                    <td>
+                        <select name="prodi">
+                            <option>-- Pilih Program Studi --</option>
+                            <option>Teknik Informatika</option>
+                            <option>Sistem Informasi</option>
+                            <option>Teknik Komputer</option>
+                            <option>Manajemen Informatika</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Hobi</td>
+                    <td>:</td>
+                    <td>
+                        <input type="checkbox" name="hobi" value="Coding"> Coding
+                        <input type="checkbox" name="hobi" value="Membaca"> Membaca
+                        <input type="checkbox" name="hobi" value="Olahraga"> Olahraga
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Alamat</td>
+                    <td>:</td>
+                    <td><textarea rows="3" cols="30"></textarea></td>
+                </tr>
+
+                <tr>
+                    <td>Upload Foto</td>
+                    <td>:</td>
+                    <td><input type="file"></td>
+                </tr>
+
+                <tr>
+                    <td></td>
+                    <td></td>
+                    <td>
+                        <input type="submit" value="Submit">
+                        <input type="reset" value="Reset">
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </fieldset>
+  <hr ><br>
+  <table border="1" width="70%">
+    <tr bgcolor="gray">
+        <th colspan="5"> DATA MAHASISWA</th>
+    </tr>
+    <tr bgcolor="gray">
+        <th> No </th>
+        <th> Nama </th>
+        <th> Nim</th>
+        <th> Program Studi</th>
+        <th> Email</th>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Fajar Fadil Hadi</td>
+        <td>2542042</td>
+        <td rowspan="2">Teknik Informatika</td>
+        <td>fajarfadil2007@gmail.com</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Rina Pernata</td>
+        <td>2542042</td>
+        <td>rina.pernata@gmail.com</td>
+    </tr>
+     <tr>
+        <td>3</td>
+        <td>Siti Aminah</td>
+        <td>2542023</td>
+        <td>Sistem Informasi</td>
+        <td>siti@gmail.com</td>
+    </tr>
+     <tr>
+        <td>4</td>
+        <td>Andi Wijaya</td>
+        <td>2542043</td>
+        <td>Teknik Komputer</td>
+        <td>andi.wijaya@gmail.com</td>
+    </tr>
+     <tr>
+        <td>5</td>
+        <td>Eko Prasetyo</td>
+        <td>2542054</td>
+        <td>Manajemen Informatika</td>
+        <td>eko.prasetyo@gmail.com</td>
+    </tr>
+  </table>
+</body>
+</html>

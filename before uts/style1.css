@@ -1,0 +1,34 @@
+
+.kotak-a {
+    background-color: #ff5733;
+    color: white;
+    width: 200px;
+    height: 100px;
+    padding: 40px; 
+    border: 2px solid #000;
+}
+
+
+.kotak-b {
+    background-color: #33ff57;
+    width: 50%; 
+    height: 100px;
+    margin: 50px; 
+    border: 10px solid #333; 
+    border-radius: 20px;
+}
+
+
+.kotak-c {
+    background-color: #3357ff;
+    color: white;
+    width: 150px; 
+    height: 150px;
+    border: 2px solid #000;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+

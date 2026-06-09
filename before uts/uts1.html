@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Feedback</title>
+</head>
+<body>
+
+    <h2>Website Saya</h2>
+    <button onclick="openPopup()">Beri Feedback</button>
+
+    <!-- Popup -->
+    <div id="popup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup()">&times;</span>
+            <h3>Form Feedback</h3>
+
+            <form>
+                <label>Nama:</label>
+                <input type="text" required>
+
+                <label>Jenis Kelamin:</label>
+                <input type="radio" name="jk"> Laki-laki
+                <input type="radio" name="jk"> Perempuan
+
+                <label>Email:</label>
+                <input type="email" required>
+
+                <label>No Telepon:</label>
+                <input type="tel">
+
+                <label>Feedback:</label>
+                <textarea rows="4"></textarea>
+
+                <button type="submit">Kirim</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        function openPopup() {
+            document.getElementById("popup").style.display = "flex";
+        }
+
+        function closePopup() {
+            document.getElementById("popup").style.display = "none";
+        }
+    </script>
+
+</body>
+</html>

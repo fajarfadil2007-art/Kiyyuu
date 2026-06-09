@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="btn-utama">Klik sayaa!</button>
+    <p id="info">Belum ada aksi</p>
+    <input type="text" id="input-nama" placeholder="KETIK APA WE"/>
+
+    <script>
+    const tombol = document.querySelector("#btn-utama");
+    const textInfo = document.querySelector("#info");
+    const inputNama = document.querySelector("#input-nama");
+
+    tombol.addEventListener("click", function () {
+        textInfo.innerText = "Tombol baru saja diklik!";
+        tombol.style.backgroundColor = "yellow";
+    });
+
+    inputNama.addEventListener("keydown", function (e) {
+
+        let namaTombol = e.key;
+        let isiInput = e.target.value;
+
+        if (!isNaN(isiInput) && isiInput !== "") {
+            textInfo.innerText = "Kamu Menekan tombol : " + isiInput.length + " digit";
+        } 
+        else {
+
+            if (namaTombol === " ") {
+                namaTombol = "Spasi";
+            }
+
+            textInfo.innerText = "Kamu Menekan tombol: " + namaTombol;
+        }
+
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar JS - Task List</title>
+    <style>
+    
+      .container-root {
+        display: flex;
+        background-color: grey;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh; /* Diubah ke vh agar memenuhi layar */
+      }
+
+      .sub-container {
+        border-radius: 5px;
+        background-color: white;
+        padding: 20px;
+        min-width: 300px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      }
+
+      .item-tugas {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 10px;
+        padding: 8px;
+        border-bottom: 1px solid #ccc;
+      }
+
+      button {
+        background-color: green;
+        color: white;
+        padding: 6px 12px;
+        border: none;
+        border-radius: 3px;
+        cursor: pointer;
+      }
+
+      /* Tombol hapus spesifik */
+      .btn-hapus {
+        background-color: #ff4d4d;
+        margin-left: 10px;
+      }
+      
+      .btn-hapus:hover {
+        background-color: #cc0000;
+      }
+    </style>
+</head>
+<body>
+
+  <div class="container-root">
+    <div class="sub-container">
+      <h1>My Task List</h1>
+      <div style="display: flex; gap: 5px;">
+        <input type="text" id="text-tugas" placeholder="tambah tugas baru..." style="flex: 1;">
+        <button onclick="add()">Tambah</button>
+      </div>
+      
+      <div id="List">
+        </div>
+    </div>
+  </div>
+
+  <script>
+    function add() {
+      var inputan = document.getElementById("text-tugas");
+      var listContainer = document.getElementById("List");
+
+      if (inputan.value.trim() !== "") {
+        var divTugas = document.createElement("div");
+        divTugas.className = "item-tugas";
+
+        var teksTugas = document.createElement("span");
+        teksTugas.innerText = inputan.value;
+
+        var btnHapus = document.createElement("button");
+        btnHapus.innerText = "Hapus";
+        btnHapus.className = "btn-hapus"; // Menambahkan class khusus hapus
+
+        // Fungsi hapus
+        btnHapus.onclick = function() {
+          divTugas.remove(); // Cara lebih singkat daripada removeChild
+        };
+
+        divTugas.appendChild(teksTugas);
+        divTugas.appendChild(btnHapus);
+        listContainer.appendChild(divTugas);
+
+        inputan.value = "";
+        inputan.focus(); // Agar kursor balik ke input lagi
+      }
+    }
+  </script>
+</body>
+</html>

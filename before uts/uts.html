@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kota Bandung</title>
+    <link rel="stylesheet" href="uts_css.css">
+</head>
+<body>
+
+    <header>
+        <h1 style="border: 2px solid black; display: inline-block;background-color: rgba(0, 0, 0, 0.8);">Kota Bandung</h1><br> 
+        <p style="border: 2px solid black; display: inline-block;background-color: rgba(0, 0, 0, 0.8);">Kota Kembang yang penuh sejarah dan keindahan</p>
+    </header>
+
+    <section class="sejarah">
+        <h2>Sejarah Kota Bandung</h2>
+        <p>
+            Kota Bandung didirikan pada tahun 1810 oleh Bupati Bandung saat itu, 
+            yaitu R.A. Wiranatakusumah II atas perintah Gubernur Jenderal Belanda.
+            Bandung berkembang pesat pada masa kolonial dan dikenal sebagai 
+            "Paris van Java" karena keindahan dan gaya hidupnya.
+        </p>
+    </section>
+
+    <section class="top-daerah">
+        <h2>Top 5 Daerah di Kota Bandung</h2>
+
+        <div class="container">
+            <div class="card">Dago</div>
+            <div class="card">Lembang</div>
+            <div class="card">Braga</div>
+            <div class="card">Cihampelas</div>
+            <div class="card">Setiabudi</div>
+            <div class="card">Kota Parahyangan</div>
+        </div>
+
+        <h3>Detail Daerah</h3>
+        <table>
+            <tr>
+                <th>Daerah</th>
+                <th>Deskripsi</th>
+            </tr>
+            <tr>
+                <td>Dago</td>
+                <td>Daerah wisata dengan pemandangan alam dan kafe modern</td>
+            </tr>
+            <tr>
+                <td>Lembang</td>
+                <td>Terkenal dengan wisata alam dan udara sejuk</td>
+            </tr>
+            <tr>
+                <td>Braga</td>
+                <td>Ikon sejarah dengan bangunan klasik</td>
+            </tr>
+            <tr>
+                <td>Cihampelas</td>
+                <td>Pusat belanja terkenal di Bandung</td>
+            </tr>
+            <tr>
+                <td>Setiabudi</td>
+                <td>Area strategis dengan banyak kuliner dan hotel</td>
+            </tr>
+            <tr>
+                <td>Kota Parahyangan</td>
+                <td>Daerah baru dan suasana baru di bandung barat</td>
+            </tr>
+        </table>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Kota Bandung</p>
+    <button onclick="openPopup()">Beri Feedback</button>
+
+    <!-- Popup -->
+    <div id="popup" class="popup">
+        <div class="popup-content">
+            <span class="close" onclick="closePopup()">&times;</span>
+            <h3>Form Feedback</h3>
+
+            <form>
+                <label>Nama:</label>
+                <input type="text" required>
+
+                <label>Jenis Kelamin:</label><br>
+                    <label class="radio-group">
+                        <input type="radio" name="jk" value="Laki-laki"> Laki-laki
+                    </label>
+
+                    <label class="radio-group">
+                        <input type="radio" name="jk" value="Perempuan"> Perempuan
+                    </label>
+                <label>Email:</label>
+                <input type="email" required>
+
+                <label>No Telepon:</label>
+                <input type="tel">
+
+                <label>Feedback:</label>
+                <textarea rows="4"></textarea>
+
+                <button type="submit">Kirim</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        function openPopup() {
+            document.getElementById("popup").style.display = "flex";
+        }
+
+        function closePopup() {
+            document.getElementById("popup").style.display = "none";
+        }
+    </script>
+    </footer>
+
+
+</body>
+</html>

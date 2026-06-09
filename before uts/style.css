@@ -1,0 +1,68 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav{
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    padding: 20px 40px;
+    justify-content: end;
+    gap: 10px;
+    border: 2px solid black;
+}
+
+.nav-buttom{
+    border: 2px solid black;
+    display: inline-block;
+    padding: 10px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    color: black;
+    transition: 0.3s ease-out;
+    box-shadow: 2px 8px 15px rgba(0, 0, 0, 0.3);
+}
+
+.nav-buttom:hover{
+    background-color: rgb(236, 236, 236);
+    scale: 1.1;
+}
+
+.container-1{
+    border: 2px solid black;
+    min-height: 100px;
+    padding: 10px;
+}
+
+.see-data{
+    display: inline-block;
+    padding: 8px;
+    border: 2px solid black;
+    text-decoration: none;
+    color: black;
+    transition: 0.3s ease-out;
+    box-shadow: 0px 5px 18px rgba(0, 0, 0, 0.3);
+}
+.see-data:hover{
+    background-color: rgb(235, 235, 235);
+    scale: 1.1;
+}
+
+table, th, td{
+    border: 2px solid black;
+    border-collapse: collapse;
+    padding: 10px;
+}
+
+table{
+    width: 100%;
+}
+
+
+.container-2{
+    border: 2px solid black;
+    padding: 10px;
+}
+
+.molecule{
+    text-align: center;
+}
